@@ -51,5 +51,5 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ## 👤 Author  
 **Pushkar Dhavane**  
-📧 [Your Email]  
-🔗 | [GitHub](https://github.com/yourusername)  
+📧 [pushkardhavane@gmail.com]  
+🔗 | [GitHub]([https://github.com/yourusername](https://github.com/Pushkard17))  
